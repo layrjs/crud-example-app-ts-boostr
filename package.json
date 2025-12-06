@@ -5,7 +5,7 @@
   "prettier": "@boostr/prettierrc",
   "devDependencies": {
     "@boostr/prettierrc": "^1.0.0",
-    "boostr": "^2.0.128",
+    "boostr": "^3.0.10",
     "prettier": "^2.4.1"
   }
 }
